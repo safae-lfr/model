@@ -1,0 +1,83 @@
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f9f9f9; /* gris très clair */
+        color: #333;
+        margin: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #5a5a5a; /* gris doux */
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    table {
+        width: 80%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        background-color: #ffffff; /* blanc pur */
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    thead {
+        background-color: #dfe6e9; /* gris pastel */
+        color: #2d3436;
+    }
+
+    th, td {
+        padding: 12px 15px;
+        text-align: center;
+        border-bottom: 1px solid #eaeaea;
+    }
+
+    tr:hover {
+        background-color: #f1f2f6; /* effet hover très léger */
+    }
+
+    th {
+        font-weight: bold;
+        font-size: 1.05em;
+    }
+
+    td {
+        font-size: 0.95em;
+    }
+
+    a, button {
+        padding: 6px 12px;
+        text-decoration: none;
+        margin: 2px;
+        border-radius: 4px;
+        font-size: 0.9em;
+    }
+
+    a[href*="create"] {
+        background-color: #6ab04c; /* vert doux */
+        color: white;
+    }
+
+    a[href*="show"] {
+        background-color: #3498db; /* bleu apaisant */
+        color: white;
+    }
+
+    a[href*="edit"] {
+        background-color: #f39c12; /* orange pastel */
+        color: white;
+    }
+
+    button {
+        background-color: #e74c3c; /* rouge doux */
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #c0392b; /* rouge un peu plus foncé */
+    }
+

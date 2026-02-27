@@ -1,0 +1,75 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffafc; /* rose très pâle */
+    color: #444;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #d46a92; /* rose poudré */
+    font-size: 2.2em;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+table {
+    width: 85%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #f7c6d9; /* rose pastel */
+    color: #fff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f0d9e7;
+}
+
+tr:hover {
+    background-color: #fdf0f5; /* hover très doux */
+}
+
+.btn {
+    padding: 6px 12px;
+    text-decoration: none;
+    margin: 3px;
+    border-radius: 20px; /* arrondi girly */
+    font-size: 0.9em;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.btn-add {
+    background-color: #a5f1a7; /* vert menthe */
+    color: #fff;
+}
+
+.btn-show {
+    background-color: #93bdf5; /* bleu ciel pastel */
+    color: #fff;
+}
+
+.btn-edit {
+    background-color: #f7c97f; /* jaune pastel */
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #ee796e; /* rose corail doux */
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
